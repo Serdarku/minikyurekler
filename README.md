@@ -1,1 +1,0 @@
-# minikyurekler

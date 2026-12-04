@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Arama motorlarına site haritasını bildir
+Sitemap: https://minikyurekleranaokulu.com.tr/sitemap.xml

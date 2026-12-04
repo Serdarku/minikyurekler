@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Minik Yürekler Anaokulu">
+  <rect width="64" height="64" rx="16" fill="#003957"/>
+  <circle cx="32" cy="30" r="11" fill="none" stroke="#f5c842" stroke-width="4"/>
+  <path d="M32 41c-6.6 0-12 4.6-12 10.3V54h24v-2.7C44 45.6 38.6 41 32 41z" fill="#f5c842" opacity=".0"/>
+  <path d="M23 45.5c4.6-4.4 13.4-4.4 18 0" fill="none" stroke="#f5c842" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#f5c842" stroke-width="3.5" stroke-linecap="round">
+    <path d="M32 9v4"/><path d="M32 47v4"/><path d="M14 30h4"/><path d="M46 30h4"/>
+    <path d="M19.3 17.3l2.8 2.8"/><path d="M41.9 39.9l2.8 2.8"/>
+    <path d="M44.7 17.3l-2.8 2.8"/><path d="M22.1 39.9l-2.8 2.8"/>
+  </g>
+</svg>
